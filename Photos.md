@@ -2,6 +2,9 @@
 
  ![IMG_9197-2](https://user-images.githubusercontent.com/46168666/66128151-87ced600-e5ed-11e9-92cb-e3452403d369.jpeg)
 
+In action
+[medium.mp4.zip](https://github.com/iwishitwassummer/zerobox/files/3686234/medium.mp4.zip)
+
 # In assembly
 ## Bottom inside
 * Headphone jack
