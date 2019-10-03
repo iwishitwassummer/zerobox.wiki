@@ -1,5 +1,3 @@
-Welcome to the zerobox wiki!
-
 
 # Parts
 ## Main
