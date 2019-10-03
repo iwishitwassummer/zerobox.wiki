@@ -1,5 +1,6 @@
 # Resources
-@MiczFlor Jukebox obviously - KUDOS
+RPi-Jukebox obviously - KUDOS
+
 https://github.com/MiczFlor/RPi-Jukebox-RFID
 
 Graceful shutdown
