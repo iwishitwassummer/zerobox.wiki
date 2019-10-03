@@ -50,7 +50,8 @@ https://www.amazon.de/gp/product/B00OZWXK7E/ref=ppx_yo_dt_b_asin_title_o06_s00?i
 Magnetic micro USB
 https://www.amazon.de/gp/product/B0713X9GTX/ref=ppx_od_dt_b_asin_title_s00?ie=UTF8&psc=1
 
-
+Micro SD card extension
+https://www.ebay.de/itm/micro-SD-TF-T-Flash-microSD-Verlangerung-Kabel-Ultraflexibel-10cm-Raspberry-Pi/122873260815?hash=item1c9bd12b0f:g:JpkAAOSw3iNdfon3
 
 ## Lipopi
 some breadboard
