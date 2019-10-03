@@ -7,6 +7,10 @@ Graceful shutdown
 
 https://github.com/NeonHorizon/lipopi/blob/master/README.power_up_power_down.md
 
+RaspiBackup
+
+https://www.linux-tips-and-tricks.de/de/raspibackupcategorie/
+
 
 # Parts
 ## Main
