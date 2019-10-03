@@ -1,3 +1,11 @@
+# Resources
+@MiczFlor Jukebox obviously - KUDOS
+https://github.com/MiczFlor/RPi-Jukebox-RFID
+
+Graceful shutdown
+
+https://github.com/NeonHorizon/lipopi/blob/master/README.power_up_power_down.md
+
 
 # Parts
 ## Main
